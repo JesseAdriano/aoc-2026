@@ -1,0 +1,28 @@
+aoc_2026::solution!(%DAY%);
+
+pub fn part_one(input: &str) -> Option<u64> {
+    let _ = input;
+    None
+}
+
+pub fn part_two(input: &str) -> Option<u64> {
+    let _ = input;
+    None
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn part_one_example() {
+        let input = aoc_2026::read_file("examples", DAY);
+        assert_eq!(part_one(&input), None);
+    }
+
+    #[test]
+    fn part_two_example() {
+        let input = aoc_2026::read_file("examples", DAY);
+        assert_eq!(part_two(&input), None);
+    }
+}

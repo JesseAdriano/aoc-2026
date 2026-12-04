@@ -1,0 +1,12 @@
+[package]
+name = "aoc-2026"
+version = "0.1.0"
+edition = "2024"
+default-run = "aoc"
+publish = false
+
+[dependencies]
+
+[[bin]]
+name = "aoc"
+path = "src/main.rs"
